@@ -1,6 +1,9 @@
-To start off, you'd could either match mappings from a certain version or map everything manually. Then, you'll need to get the mapping tool called Enigma.<br>
-You can get it from one of the following links:
+To start off mapping, you could either match mappings from a certain version or map everything manually. Then, you will need to get the mapping tool called Enigma.
+
+You can get Enigma from one of the following links:
 * [MCPHackers' MCPEnigma](https://github.com/MCPHackers/MCPEnigma)
+
+MCPEnigma supports reading SRGs and MCP 43 format CSVs.
 * [FabricMC's Enigma (Prebuilt)](https://maven.fabricmc.net/cuchaz/enigma-swing/)
 
 After running Enigma, head over to "File" tab in menu bar, choose "Open Jar..." and open the jar of whatever version you're trying to map.<br>
