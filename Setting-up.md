@@ -15,7 +15,7 @@ If no arguments provided, it'll show the list of available versions, but you can
 **A:** Make sure that the default java on your PC is a JDK, not a JRE. Alternatively if you don't want to change the default, you can run CLI with java that you want<br>
 <br>
 **Q:** I need to decompile `<insert any mod>`. How can I do that?<br>
-**A:** Run setup for vanilla version that the mod is for. Replace `minecraft.jar` in `jars` folder with the one that has mod loader installed. Decompile.<br>
+**A:** Run setup for vanilla version that the mod is for. Replace `minecraft.jar` in `jars` folder with the one that has the mod installed. Decompile.<br>
 <br>
 **Q:** I'm getting errors after decompiling a mod. What should I do?<br>
 **A:** Fix all compilation errors in source and run **Update MD5 task** when you are done.
