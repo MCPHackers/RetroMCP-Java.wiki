@@ -5,6 +5,7 @@
 * [How to create mappings?](https://github.com/MCPHackers/RetroMCP-Java/wiki/Creating-Mappings)
 ### Decompiling
 * [Setting up](https://github.com/MCPHackers/RetroMCP-Java/wiki/Setting-up)
+* [Working with source](https://github.com/MCPHackers/RetroMCP-Java/wiki/Working-with-source)
 ### Patching
 * [Creating patches](https://github.com/MCPHackers/RetroMCP-Java/wiki/Creating-patches)
 ### Internals
