@@ -6,4 +6,5 @@
 ### Decompiling
 * [Setting up](https://github.com/MCPHackers/RetroMCP-Java/wiki/Setting-up)
 ### Patching
+* [Creating patches](https://github.com/MCPHackers/RetroMCP-Java/wiki/Creating-patches)
 ### Internals
