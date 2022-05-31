@@ -4,7 +4,7 @@ You can run edited source in IDE, like normal, but you can also use **Run task**
 For that you need to:
 * **GUI:**
   * Recompile source by pressing the button that says "Recompile"
-  * Start client or server by selecting an option in **MCP** dropdown in the **menu bar**
+  * Start client or server by selecting the option in **MCP** dropdown in the **menu bar**
 * **CLI:**
   * Recompile source by running `recompile` command
   * Start client or server by running `start client` or `start server` command
