@@ -10,5 +10,6 @@ For that you need to:
   * Start client or server by running `start client` or `start server` command
 # Adding resources and libraries
 * If you want to include external library .jars to the classpath during recompilation add them
-  to a folder called `lib`. If you want to keep libraries localized to a specific side added them to `lib/client` and `lib/server` for client and server respectfully
+  to a folder called `lib`. If you want to keep libraries localized to a specific side added them to `lib/client` and `lib/server` for client and server respectfully<br>
+If you want to include these libraries in IDE you'll have to add them manually
 * To add new resources to the game, put them in the same directory as source for client or server. That way if you're using IDE those assets will be included there too.
