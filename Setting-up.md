@@ -1,4 +1,4 @@
-* First, get a release of RetroMCP (Preferably latest)
+* First, get a release of RetroMCP (Preferably pre1)
 * Run it either by double clicking or by launching it in terminal with `java -jar`<br>
 That'll open it either in a GUI or a console
 * Run setup
