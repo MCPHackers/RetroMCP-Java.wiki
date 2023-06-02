@@ -5,7 +5,7 @@ Matching allows modders like us, with already very little time to spare, to auto
 The ideal places to get Matcher are from sfPlayer1's Github, and FabricMC's github.
 * [sfPlayer1 Matcher](https://github.com/sfPlayer1/Matcher)
 * [FabricMC Matcher](https://github.com/FabricMC/Matcher)
-* (Both of these require Java 11 to compile and run.) 
+* (Both of these require Java 11+ to compile and run.) 
 
 # What next?
 Reading the next tutorial, of course!
