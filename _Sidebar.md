@@ -1,3 +1,4 @@
+### General
 - [Home](https://github.com/MCPHackers/RetroMCP-Java/wiki#welcome-to-the-retromcp-java-wiki)<br><br>
 - [FAQ](https://github.com/MCPHackers/RetroMCP-Java/wiki/FAQ)
 ### Matching
