@@ -1,4 +1,3 @@
-# FAQ
 **Q:** There's a popup saying "Java Development Kit not found!" when I try to run jar. How do I fix it?<br>
 **A:** Make sure that the default java on your PC is a JDK, not a JRE. Alternatively if you don't want to change the default, you can run CLI with java that you want<br>
 <br>
