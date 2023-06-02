@@ -1,13 +1,13 @@
-* First, get a release of RetroMCP (Preferably pre1)
-* Run it either by double clicking or by launching it in terminal with `java -jar`<br>
-That'll open it either in a GUI or a console
-* Run setup
-  * If you're using console, select the desired version using `setup` command<br>
-If no arguments provided, it'll show the list of available versions, but you can also specify one of existing versions to skip it.
-  * If you're using GUI, select the desired version in the top right corner
-* After that, you're ready to run **decompile task**
-  * In console run `decompile` command
-  * In GUI just click the button that says "Decompile" in the top left corner
+* First, get a release of RetroMCP from [releases](https://github.com/MCPHackers/RetroMCP-Java/releases).
+* Run RetroMCP by double clicking on the JAR file or by launching it in terminal with `java -jar`<br>
+If launched by the former method, a GUI should automatically show up. For the latter method, a console-based interface will show up.
+* Run the `setup` task
+  * If you are using the console interface, select the desired version using `setup` command<br>
+If no arguments are provided, RetroMCP will show the list of available versions, but you can also specify one of existing versions to skip it.
+  * If you are using the GUI, select the desired version in the top right corner
+* After that, you're ready to decompile Minecraft.
+  * In console, run the `decompile` command
+  * In the GUI, click the button that says "Decompile" in the top left corner
 * It's done. You can open `workspace` in eclipse or `workspace/Client/Client.iml` and `workspace/Server/Server.iml` if you're using IntelliJ
 
 # FAQ
