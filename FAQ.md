@@ -7,5 +7,5 @@
 **Q:** I'm getting errors after decompiling a mod. What should I do?<br>
 **A:** Fix all compilation errors in source and run **Update MD5 task** when you are done.
 
-**Q:** What is unsupported class file major version XX when running my mod?
+**Q:** What is unsupported class file major version XX when running my mod?<br>
 **A:** Unsupported class file major version means that you compiled a file with a newer version than what your Java version install supports, or what ASM supports when re-defining classes (such is the case with LaunchWrapper).
