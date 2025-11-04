@@ -8,6 +8,8 @@ If no arguments are provided, RetroMCP will show the list of available versions,
 * After that, you're ready to decompile Minecraft.
   * In console, run the `decompile` command
   * In the GUI, click the button that says "Decompile" in the top left corner
-* It's done. You can open `workspace` in eclipse or `workspace/Client/Client.iml` and `workspace/Server/Server.iml` if you're using IntelliJ
+* It's done. You can open `workspace` in eclipse or `workspace/Client/Client.iml` and `workspace/Server/Server.iml` if you're using IntelliJ.
+
+In RetroMCP-Java versions post release v1.0, workspaces are not created automatically. This is done for portability reasons. The `minecraft_client` and `minecraft_server` folders can be imported as projects into an existing workspace. You can also create a `workspace` folder for Eclipse and import them that way.
 
 Refer to the [FAQ](https://github.com/MCPHackers/RetroMCP-Java/wiki/FAQ) for any issues that may occur.
