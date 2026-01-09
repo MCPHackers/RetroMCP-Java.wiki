@@ -11,3 +11,4 @@
 ### Patching
 * [Creating patches](https://github.com/MCPHackers/RetroMCP-Java/wiki/Creating-patches)
 ### Internals
+* [How to create a new version?](https://github.com/MCPHackers/RetroMCP-Java/wiki/How-to-create-a-new-version%3F)
