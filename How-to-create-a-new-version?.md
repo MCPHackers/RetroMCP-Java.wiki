@@ -3,11 +3,13 @@ This tutorial assumes you have already read through the [[Creating mappings]] pa
 Mappings must be in Tiny v2 format for this step. The namespaces should also be `official` and `named` at the top of the header.
 For versions after (and including) RetroMCP-Java v1.0, mappings must also be merged in that both client and server mappings are present in one Tiny v2 format mappings file.
 
-To do this, one must place their mappings in the same directory as a RetroMCP-Java instance, named as `client.tiny` and `server.tiny` respectively. If one does not have a server for their version, there is no need to create a server.tiny file.
+To do this, one must place their mappings in the same directory as a RetroMCP-Java instance, named as `client.tiny` and `server.tiny` respectively. If one does not have a server for their version, there is no need to create a `server.tiny` file.
 
-After doing so, one can run the "Merge mappings" task in RetroMCP-Java which will merge the client.tiny (and server.tiny if it exists) into 1 Tiny v2 format mapping file. If only client.tiny exists, then the namespaces are re-arranged such that `official -> named` becomes `named -> client`. If server.tiny also exists, then it becomes `named -> client/server` where client/server are the obfuscated names present inside the Minecraft client and server JARs.
+After doing so, one can run the "Merge mappings" task in RetroMCP-Java which will merge the `client.tiny` (and `server.tiny` if it exists) into 1 Tiny v2 format mapping file. If only client.tiny exists, then the namespaces are re-arranged such that `official -> named` becomes `named -> client`. If server.tiny also exists, then it becomes `named -> client/server` where client/server are the obfuscated names present inside the Minecraft client and server JARs.
 
 The output of this task will be present in the same directory as the RetroMCP-Java instance named as `merged.tiny`. The easiest way to create a version is to use a similar version (e.g. c0.0.23a -> c0.0.23a_01), replace the `minecraft.jar` and `minecraft_server.jar` before decampiling, place `merged.tiny` and rename it to `mappings.tiny` in the `conf` folder. 
+
+<img width="785" height="235" alt="image" src="https://github.com/user-attachments/assets/1730c209-8947-42a8-b9d5-bc22ba7cdf57" />
 
 After that, patches must be regenerated (unless similar enough) which involves deleting `client.patch` and `server.patch`. Additionally, it is wise to regenerate access files `client.access` and `server.access`. 
 
