@@ -26,7 +26,7 @@ The basic format of Exceptor files are as follows:
 com/mojang/comm/ConnectionList/<init> (ILcom/mojang/minecraft/server/MinecraftServer;)V java/io/IOException
 ```
 
-The above example will add `IOException` to the constructor of ConnectionList which takes an `int` and a `MinecraftServer` instance as parameters.
+The above example will add `IOException` to the constructor of `ConnectionList` which takes an `int` and a `MinecraftServer` instance as parameters.
 
 ## Writing Access files
 Access files are used to alter visibility of a class, method, or field. Again, ProGuard can narrow the visibility of these members at the bytecode level which is valid but not at the source code level. Access files are named `client.access` / `server.access` as a holdover from previous versions of RetroMCP-Java. When decompiling as Merged, both access files are applied to the codebase.
@@ -38,7 +38,7 @@ PRIVATE net/minecraft/client/Minecraft fullscreen
 PROTECTED net/minecraft/client/Minecraft startGame ()V
 ```
 
-The above example access widens `Minecraft.class` to be public, makes the `fullscreen` field be private, and makes the `startGame` (which returns void) method be protected.
+The above example access widens `Minecraft.class` to be public, makes the `fullscreen` field be private, and makes the `startGame` (which returns `void`) method be protected.
 
 ## Creating patches
 The final step of creating all the files needed to successfully decompile a version is to fix any and all errors that resulted in decompilation. This may include functions that Fernflower failed to decompile or it may include functions that Fernflower inadvertently changed the behavior of. For example, many Infdev versions require patches to fix blocks being broken from appearing in the middle of the screen instead of going straight to the hot bar.
